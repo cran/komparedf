@@ -1,0 +1,27 @@
+Package: komparedf
+Type: Package
+Title: Compare Data Frames Diagnostically
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Kevin", "Wong",
+      email = "kevinw26@gmail.com",
+      role = c("aut", "cre", "cph")
+    )
+  )
+Description: Compares two data frames for differences in schema, keys, and values.
+License: GPL-2
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+RoxygenNote: 8.0.0
+Imports: cli, dplyr, generics, glue, lubridate, pillar, purrr, rlang,
+        stringr, tibble, tidyr, vctrs
+Suggests: bit64, nanotime, openxlsx, testthat (>= 3.0.0), withr,
+        writexl
+Config/testthat/edition: 3
+NeedsCompilation: no
+Packaged: 2026-11-17 16:57:50 UTC; ifly6
+Author: Kevin Wong [aut, cre, cph]
+Maintainer: Kevin Wong <kevinw26@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-11 13:42:12 UTC
